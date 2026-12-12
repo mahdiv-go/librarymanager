@@ -13,6 +13,10 @@ Open the project in IntelliJ IDEA with JDK 17 or newer, then run `com.library.Ma
 
 ![Personal Library Manager running](docs/screenshot.png)
 
+## UML Class Diagram
+
+![UML class diagram](docs/uml.png)
+
 ## Reflection
 
 As a second-year IT student, building the Personal Library Manager helped me connect object-oriented programming concepts with a practical desktop application. The most challenging part was coordinating the Swing interface with the library data: after searching, sorting, or editing a row, I needed to make sure the selected table row still referred to the correct book or magazine. Using each item’s ID helped me keep those operations reliable.
